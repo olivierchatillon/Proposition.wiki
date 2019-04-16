@@ -10,5 +10,4 @@ I am facing 2 problems at this time  : <br>
 
 # SOLUTION<br>
 Lead selects his month of departure (january 2020, february 2020...)<br>
-And each prices are updated. It means, admin DB must communicate with this page.
-
+And each prices are updated instantly. It means, admin DB must include all prices to communicate with this page.
