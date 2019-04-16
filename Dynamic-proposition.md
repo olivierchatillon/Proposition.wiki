@@ -1,5 +1,4 @@
-At the moment when a lead is interested in CREWZ and is asking for pricing, We send a web page per destination. Let's take the Seychelles proposition : 
-[https://www.crewz.io/seychelles](Proposition page)<br>
+At the moment when a lead is interested in CREWZ and is asking for pricing, We send a web page per destination. Let's take the Seychelles proposition : [proposition seychelles](https://www.crewz.io/seychelles)<br>
 
 On this page user can see prices per person for 7 nights/8day and 9 nights/10 days.<br>
 You see package flight included and options.<br>
