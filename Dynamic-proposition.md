@@ -5,8 +5,8 @@ You see package flight included and options.<br>
 Pricing per month is very important to show first. Pricing per month depends on departure date. If departure is in 7 months, monthly amount will be different than if departure was in 12 months. <br>
 
 I am facing 2 problems at this time  : <br>
-*Actual proposition has a monthly payement divided in 12 months. When user is asking me a proposition for a specific date of departure, I need to calculate manually the monthly payement and change each amount manually.<br>
-*This page is shared with lead's friends. Proposition must be accurate with departure date.<br>
+*Actual proposition has a monthly payement divided in 12 months. When user is asking me a proposition for a specific date of departure, I need to calculate and change manually each monthly amount or send an email aside.<br>
+*The lead is sharing this page with his group of friends. Proposition must be accurate with departure date.<br>
 
 # SOLUTION<br>
 Lead selects his month of departure (january 2020, february 2020...)<br>
